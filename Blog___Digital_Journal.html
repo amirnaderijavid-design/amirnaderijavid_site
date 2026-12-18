@@ -1,0 +1,410 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog — Amirreza Naderijavid</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="22c8f9be18abcdd1===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#0057FF',
+        'light-primary': '#0043C8',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0057FF',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#2B303B',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E9ECEF',
+        'light-on-secondary-container': '#111318',
+        'light-surface': '#FFFFFF',
+        'light-surface-container-low': '#F8F9FA',
+        'light-surface-container': '#F1F3F5',
+        'light-surface-container-high': '#E9ECEF',
+        'light-on-surface': '#111318',
+        'light-on-surface-variant': '#495057',
+        'light-outline': '#6C757D',
+        'light-outline-variant': '#DEE2E6',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'dark-primary': '#7AA7FF',
+        'dark-on-primary': '#001A4D',
+        'dark-primary-container': '#0057FF',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#C5CBD6',
+        'dark-on-secondary': '#111318',
+        'dark-secondary-container': '#252A36',
+        'dark-on-secondary-container': '#F4F6F9',
+        'dark-surface': '#0F1115',
+        'dark-surface-container-low': '#161920',
+        'dark-surface-container': '#1C2029',
+        'dark-surface-container-high': '#252A36',
+        'dark-on-surface': '#F4F6F9',
+        'dark-on-surface-variant': '#ADB5BD',
+        'dark-outline': '#8B93A1',
+        'dark-outline-variant': '#2B303B',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Raleway"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-md': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'mono-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '300ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+  <script>
+    try {
+      if (localStorage.getItem('theme') === 'dark') {
+        document.documentElement.classList.add('dark');
+      }
+    } catch (e) {}
+  </script>
+</head>
+<body class="bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body antialiased selection:bg-accent selection:text-light-on-primary">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Sticky Navigation Bar (Shell Parity) -->
+    <header class="sticky top-0 z-40 border-b border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface">
+      <div class="max-w-[1200px] mx-auto px-page-margin h-16 flex items-center justify-between gap-gutter-md">
+        <a href="../home/Home.html#top" class="font-mono text-label-sm tracking-widest uppercase text-light-on-surface dark:text-dark-on-surface hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change whitespace-nowrap">
+          AMIRREZA NADERIJAVID
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-lg">
+          <a href="../home/Home.html#top" class="nav-link font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface py-gutter-xs whitespace-nowrap transition-colors duration-state-change">Home</a>
+          <a href="../home/Home.html#about" class="nav-link font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface py-gutter-xs whitespace-nowrap transition-colors duration-state-change">About</a>
+          <a href="../home/Home.html#education" class="nav-link font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface py-gutter-xs whitespace-nowrap transition-colors duration-state-change">Education</a>
+          <a href="../home/Home.html#interests" class="nav-link font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface py-gutter-xs whitespace-nowrap transition-colors duration-state-change">Interests</a>
+          <a href="../home/Home.html#journey" class="nav-link font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface py-gutter-xs whitespace-nowrap transition-colors duration-state-change">My Journey</a>
+          <a href="Blog.html" class="nav-link font-label text-label-lg text-light-primary dark:text-dark-primary border-b-2 border-light-primary dark:border-dark-primary py-gutter-xs whitespace-nowrap transition-colors duration-state-change">Blog</a>
+          <a href="../home/Home.html#contact" class="nav-link font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface py-gutter-xs whitespace-nowrap transition-colors duration-state-change">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <!-- COMPONENT: button-icon (Theme Toggle) -->
+          <button id="theme-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle light or dark mode" class="inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface transition-colors duration-state-change ease-state-change hover:bg-light-surface-container dark:hover:bg-dark-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
+            <span id="theme-icon" class="material-symbols-outlined text-[20px]" aria-hidden="true">dark_mode</span>
+          </button>
+
+          <!-- Mobile Menu Button -->
+          <button id="mobile-menu-btn" type="button" aria-label="Open navigation menu" aria-expanded="false" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface transition-colors duration-state-change hover:bg-light-surface-container dark:hover:bg-dark-surface-container">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobile-menu" hidden class="md:hidden border-t border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface px-page-margin py-gutter-md">
+        <nav aria-label="Mobile navigation" class="flex flex-col gap-gutter-sm">
+          <a href="../home/Home.html#top" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant py-gutter-xs">Home</a>
+          <a href="../home/Home.html#about" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant py-gutter-xs">About</a>
+          <a href="../home/Home.html#education" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant py-gutter-xs">Education</a>
+          <a href="../home/Home.html#interests" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant py-gutter-xs">Interests</a>
+          <a href="../home/Home.html#journey" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant py-gutter-xs">My Journey</a>
+          <a href="Blog.html" class="font-label text-label-lg text-light-primary dark:text-dark-primary py-gutter-xs">Blog</a>
+          <a href="../home/Home.html#contact" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant py-gutter-xs">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- Blog Editorial Header -->
+      <section class="max-w-[1200px] mx-auto px-page-margin pt-section-sm md:pt-section-lg pb-gutter-xl">
+        <div class="flex flex-col gap-gutter-md max-w-prose">
+          <span class="font-mono text-label-sm uppercase tracking-wider text-light-primary dark:text-dark-primary">DIGITAL JOURNAL</span>
+          <h1 class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface dark:text-dark-on-surface text-balance">
+            Journal &amp; Reflections
+          </h1>
+          <p class="font-body text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">
+            Essays, notes, and personal perspectives on Computer Engineering, university life in Tabriz, kickboxing discipline, and continuous growth.
+          </p>
+        </div>
+
+        <!-- Category Filter Chips & Search -->
+        <div class="mt-gutter-xl flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-md pt-gutter-lg border-t border-light-outline-variant dark:border-dark-outline-variant">
+          <div id="category-filters" class="flex flex-wrap items-center gap-gutter-sm" role="group" aria-label="Filter articles by category">
+            <!-- COMPONENT: chip-action -->
+            <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="true" data-category="all" type="button" class="filter-chip inline-flex items-center px-gutter-md py-gutter-sm rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg">All</span>
+            </button>
+            <button data-component-id="chip-filter-inactive" data-component-type="chip" data-component-variant="filter" aria-pressed="false" data-category="Personal Thoughts" type="button" class="filter-chip inline-flex items-center px-gutter-md py-gutter-sm rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low text-light-on-surface-variant dark:text-dark-on-surface-variant font-label text-label-lg transition-colors duration-state-change ease-state-change hover:border-light-primary dark:hover:border-dark-primary">
+              <span data-design-text-token="label-lg">Personal Thoughts</span>
+            </button>
+            <button data-component-id="chip-filter-inactive" data-component-type="chip" data-component-variant="filter" aria-pressed="false" data-category="University Life" type="button" class="filter-chip inline-flex items-center px-gutter-md py-gutter-sm rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low text-light-on-surface-variant dark:text-dark-on-surface-variant font-label text-label-lg transition-colors duration-state-change ease-state-change hover:border-light-primary dark:hover:border-dark-primary">
+              <span data-design-text-token="label-lg">University Life</span>
+            </button>
+            <button data-component-id="chip-filter-inactive" data-component-type="chip" data-component-variant="filter" aria-pressed="false" data-category="Computer Engineering" type="button" class="filter-chip inline-flex items-center px-gutter-md py-gutter-sm rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low text-light-on-surface-variant dark:text-dark-on-surface-variant font-label text-label-lg transition-colors duration-state-change ease-state-change hover:border-light-primary dark:hover:border-dark-primary">
+              <span data-design-text-token="label-lg">Computer Engineering</span>
+            </button>
+            <button data-component-id="chip-filter-inactive" data-component-type="chip" data-component-variant="filter" aria-pressed="false" data-category="Technology" type="button" class="filter-chip inline-flex items-center px-gutter-md py-gutter-sm rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low text-light-on-surface-variant dark:text-dark-on-surface-variant font-label text-label-lg transition-colors duration-state-change ease-state-change hover:border-light-primary dark:hover:border-dark-primary">
+              <span data-design-text-token="label-lg">Technology</span>
+            </button>
+            <button data-component-id="chip-filter-inactive" data-component-type="chip" data-component-variant="filter" aria-pressed="false" data-category="Sports &amp; Fitness" type="button" class="filter-chip inline-flex items-center px-gutter-md py-gutter-sm rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low text-light-on-surface-variant dark:text-dark-on-surface-variant font-label text-label-lg transition-colors duration-state-change ease-state-change hover:border-light-primary dark:hover:border-dark-primary">
+              <span data-design-text-token="label-lg">Sports &amp; Fitness</span>
+            </button>
+            <button data-component-id="chip-filter-inactive" data-component-type="chip" data-component-variant="filter" aria-pressed="false" data-category="Personal Development" type="button" class="filter-chip inline-flex items-center px-gutter-md py-gutter-sm rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low text-light-on-surface-variant dark:text-dark-on-surface-variant font-label text-label-lg transition-colors duration-state-change ease-state-change hover:border-light-primary dark:hover:border-dark-primary">
+              <span data-design-text-token="label-lg">Personal Development</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Articles Grid -->
+      <section class="border-t border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low py-section-sm md:py-section-lg">
+        <div class="max-w-[1200px] mx-auto px-page-margin">
+          <div id="articles-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+
+          <!-- Article 1: Sports & Fitness -->
+          <a href="../article/Article.html" data-category="Sports &amp; Fitness" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="article-card h-full group flex flex-col gap-gutter-md p-gutter-md rounded-md bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant transition-colors duration-state-change ease-state-change hover:border-light-primary dark:hover:border-dark-primary">
+            <div class="w-full h-48 rounded-DEFAULT bg-light-surface-container-high dark:bg-dark-surface-container-high overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCaslrWB4HGuCrVcXxZ36GZRFR4QrOOx2ptbxeqSxMcTp-8obZO0NMmujNSDdDYqeHYeIGTqS1wE1785Q6PofDR8vgQYr3-EDVU9pFsjV6k6cfWf16OqvA_O4b19rAHj-6VNWnYh932Pn9fEhdTo7AmzcRBwiuef9nwdsyBEnqxrsEdeJdbw00hH9dBZEZV23StDsAhfX371TPvGuB8ilnrlE6H83SNrnPkNQv4g9bK31vjPSwclQq5Ew" alt="Minimalist heavy bag chain and geometric shadow" class="w-full h-full object-cover" data-stitch-original-src="3882e6d9ae0f4804===../../images/blog_discipline.jpg">
+            </div>
+            <header class="flex flex-col gap-gutter-xs px-gutter-xs flex-1">
+              <span data-design-text-token="label-sm" class="font-mono text-label-sm text-light-primary dark:text-dark-primary tabular-nums">SPORTS &amp; FITNESS · 4 MIN READ</span>
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface group-hover:text-light-primary dark:group-hover:text-dark-primary transition-colors duration-state-change">Discipline on the Mat, Focus at the Desk</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Reflections on how kickboxing training reinforces consistency, patience, and mental strength.</p>
+            </header>
+            <div class="px-gutter-xs pt-gutter-xs border-t border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between">
+              <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-outline tabular-nums">Dec 12, 2026</span>
+              <span class="font-label text-label-lg text-light-primary dark:text-dark-primary">Read →</span>
+            </div>
+          </a>
+
+          <!-- Article 2: University Life -->
+          <a href="../article/Article.html" data-category="University Life" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="article-card h-full group flex flex-col gap-gutter-md p-gutter-md rounded-md bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant transition-colors duration-state-change ease-state-change hover:border-light-primary dark:hover:border-dark-primary">
+            <div class="w-full h-48 rounded-DEFAULT bg-light-surface-container-high dark:bg-dark-surface-container-high overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrD4i2rtdF5GPLFpH3SzVJA0wt-BmpcOG3xFXQo1vO0gBdRybcfS4sns4Wl2EE9l8HgmVKo5ie4yAhOnEIAd9ngKw5N2jJhqlmKpQCrRbOjv6Dc64pbML2dKRPJK9wD943eHWFOtNn4leTtITHHZfYuOckvhA5Tr9a5JUUEfGq43igWJ02y7uvco41TXFOkTssmhrKoI_YP2OV0zH-uB1JAHlUm9Qr6Xx00n6YtCIOWPA7whJ00" alt="Quiet modern university library reading room" class="w-full h-full object-cover" data-stitch-original-src="0f24a5a34c5472ab===../../images/blog_tabriz.jpg">
+            </div>
+            <header class="flex flex-col gap-gutter-xs px-gutter-xs flex-1">
+              <span data-design-text-token="label-sm" class="font-mono text-label-sm text-light-primary dark:text-dark-primary tabular-nums">UNIVERSITY LIFE · 5 MIN READ</span>
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface group-hover:text-light-primary dark:group-hover:text-dark-primary transition-colors duration-state-change">Notes from the Third Semester in Tabriz</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Balancing coursework, campus routines, and personal growth at the University of Tabriz.</p>
+            </header>
+            <div class="px-gutter-xs pt-gutter-xs border-t border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between">
+              <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-outline tabular-nums">Nov 28, 2026</span>
+              <span class="font-label text-label-lg text-light-primary dark:text-dark-primary">Read →</span>
+            </div>
+          </a>
+
+          <!-- Article 3: Personal Development -->
+          <a href="../article/Article.html" data-category="Personal Development" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="article-card h-full group flex flex-col gap-gutter-md p-gutter-md rounded-md bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant transition-colors duration-state-change ease-state-change hover:border-light-primary dark:hover:border-dark-primary">
+            <div class="w-full h-48 rounded-DEFAULT bg-light-surface-container-high dark:bg-dark-surface-container-high overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCL3-LRZtxXGRPIvIagLrNXkMHxtJPff4G0yQ2hPFAfyK1rVtyG4I0aeY9uZXQUCUJjzOrK5ePSkQvB_pKxc6bGS40I2JcUbjWf34Jn2-DT6F20g73jJYMP3Qb2ub5YUSz0V-h5J7_Oe-EsxbLMmBJMFJcYUc0wL3bsKy87eFwl4lkbs01ijnikpAwmEtieXm1h_BQGjRcD1iX96a88bVgZt03yMeHZ1wEFoNHX9bgXP7ER8BvV" alt="Engineering sketch paper and technical pen" class="w-full h-full object-cover" data-stitch-original-src="1c29c5fe1ad22ed9===../../images/blog_learning.jpg">
+            </div>
+            <header class="flex flex-col gap-gutter-xs px-gutter-xs flex-1">
+              <span data-design-text-token="label-sm" class="font-mono text-label-sm text-light-primary dark:text-dark-primary tabular-nums">PERSONAL DEVELOPMENT · 3 MIN READ</span>
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface group-hover:text-light-primary dark:group-hover:text-dark-primary transition-colors duration-state-change">Building a Habit of Lifelong Learning</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Why steady daily curiosity outlasts short bursts of motivation.</p>
+            </header>
+            <div class="px-gutter-xs pt-gutter-xs border-t border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between">
+              <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-outline tabular-nums">Nov 10, 2026</span>
+              <span class="font-label text-label-lg text-light-primary dark:text-dark-primary">Read →</span>
+            </div>
+          </a>
+
+          <!-- Article 4: Computer Engineering -->
+          <a href="../article/Article.html" data-category="Computer Engineering" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="article-card h-full group flex flex-col gap-gutter-md p-gutter-md rounded-md bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant transition-colors duration-state-change ease-state-change hover:border-light-primary dark:hover:border-dark-primary">
+            <div class="w-full h-48 rounded-DEFAULT bg-light-surface-container-high dark:bg-dark-surface-container-high overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBNsL-02G_wqJanZ89JOzoODOMd1dmLelYYg0uvad3NPFT3OrCGJbu5SGoQ3sJgADpPfIKGrdej4XTdbD_6xMcGI0_CnyaRYVI1T_y2GuW5hNjVgkR8O0fh1c2Z0AyuKf5KrR_55Jn_Sg2rHvdDunQL1Hus1kX8Y1DTbH1MUEl0QCjbi7IWO49ISOYkAqKbMYKg8z3zLvkN5ySVkj8b1QzXtNpBu5IWmNL406iuTxsrl12kslYOItGN" alt="Minimalist desk with laptop and open notebook" class="w-full h-full object-cover" data-stitch-original-src="5339032a0a4e68f4===../../images/tech_editorial.jpg">
+            </div>
+            <header class="flex flex-col gap-gutter-xs px-gutter-xs flex-1">
+              <span data-design-text-token="label-sm" class="font-mono text-label-sm text-light-primary dark:text-dark-primary tabular-nums">COMPUTER ENGINEERING · 4 MIN READ</span>
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface group-hover:text-light-primary dark:group-hover:text-dark-primary transition-colors duration-state-change">From Math &amp; Physics to Computer Engineering</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">How high school foundations in analytical problem-solving carry into engineering.</p>
+            </header>
+            <div class="px-gutter-xs pt-gutter-xs border-t border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between">
+              <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-outline tabular-nums">Oct 22, 2026</span>
+              <span class="font-label text-label-lg text-light-primary dark:text-dark-primary">Read →</span>
+            </div>
+          </a>
+
+          <!-- Article 5: Personal Thoughts -->
+          <a href="../article/Article.html" data-category="Personal Thoughts" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="article-card h-full group flex flex-col gap-gutter-md p-gutter-md rounded-md bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant transition-colors duration-state-change ease-state-change hover:border-light-primary dark:hover:border-dark-primary">
+            <div class="w-full h-48 rounded-DEFAULT bg-light-surface-container-high dark:bg-dark-surface-container-high overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrB-MwxTXZOUtWq6XyfODQEEkhtJDX1Vvnyoz_qA9iTj0hl6zA3XjUlPeMU27zJP4IAwPnIzOEM2ntnIbVLcjvBgD_E5bfDzEhKx_zoEvc6EeNngM0o56peZSdSK0t34PAnv7IMOgzLEeguqvukI96PMs8AzjLru4GvEzNdFHcPOT_UKbju2_gQxDU0jInJurmI8o47KL9_7qOUY9f6amVSQm0Z2wv42LcBl2ROa1sSa5m9_GgK7x51RzJxoBGDU" alt="Black leather kickboxing gloves on charcoal bench" class="w-full h-full object-cover" data-stitch-original-src="105ca4a8798d41be===../../images/kickboxing_editorial.jpg">
+            </div>
+            <header class="flex flex-col gap-gutter-xs px-gutter-xs flex-1">
+              <span data-design-text-token="label-sm" class="font-mono text-label-sm text-light-primary dark:text-dark-primary tabular-nums">PERSONAL THOUGHTS · 3 MIN READ</span>
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface group-hover:text-light-primary dark:group-hover:text-dark-primary transition-colors duration-state-change">Leaving Sarab, Carrying Its Lessons Forward</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Why your hometown values stay with you as you build a new life in another city.</p>
+            </header>
+            <div class="px-gutter-xs pt-gutter-xs border-t border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between">
+              <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-outline tabular-nums">Oct 04, 2026</span>
+              <span class="font-label text-label-lg text-light-primary dark:text-dark-primary">Read →</span>
+            </div>
+          </a>
+
+          <!-- Article 6: Technology -->
+          <a href="../article/Article.html" data-category="Technology" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="article-card h-full group flex flex-col gap-gutter-md p-gutter-md rounded-md bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant transition-colors duration-state-change ease-state-change hover:border-light-primary dark:hover:border-dark-primary">
+            <div class="w-full h-48 rounded-DEFAULT bg-light-surface-container-high dark:bg-dark-surface-container-high overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCL3-LRZtxXGRPIvIagLrNXkMHxtJPff4G0yQ2hPFAfyK1rVtyG4I0aeY9uZXQUCUJjzOrK5ePSkQvB_pKxc6bGS40I2JcUbjWf34Jn2-DT6F20g73jJYMP3Qb2ub5YUSz0V-h5J7_Oe-EsxbLMmBJMFJcYUc0wL3bsKy87eFwl4lkbs01ijnikpAwmEtieXm1h_BQGjRcD1iX96a88bVgZt03yMeHZ1wEFoNHX9bgXP7ER8BvV" alt="Technical notebook and minimalist desk setup" class="w-full h-full object-cover" data-stitch-original-src="1c29c5fe1ad22ed9===../../images/blog_learning.jpg">
+            </div>
+            <header class="flex flex-col gap-gutter-xs px-gutter-xs flex-1">
+              <span data-design-text-token="label-sm" class="font-mono text-label-sm text-light-primary dark:text-dark-primary tabular-nums">TECHNOLOGY · 4 MIN READ</span>
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface group-hover:text-light-primary dark:group-hover:text-dark-primary transition-colors duration-state-change">Why I Built a Personal Digital Journal</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Creating a quiet, intentional corner of the web to document growth and ideas.</p>
+            </header>
+            <div class="px-gutter-xs pt-gutter-xs border-t border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between">
+              <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-outline tabular-nums">Sep 18, 2026</span>
+              <span class="font-label text-label-lg text-light-primary dark:text-dark-primary">Read →</span>
+            </div>
+          </a>
+
+        </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer (Shell Parity) -->
+    <footer class="border-t border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low pb-24 md:pb-0">
+      <div class="max-w-[1200px] mx-auto px-page-margin py-section-sm flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-mono text-label-sm tracking-widest uppercase text-light-on-surface dark:text-dark-on-surface">AMIRREZA NADERIJAVID</span>
+          <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">&#34;Learning, Growing, and Building My Future.&#34;</p>
+        </div>
+
+        <div class="flex flex-col sm:flex-row items-start sm:items-center gap-gutter-lg">
+          <div class="flex items-center gap-gutter-sm">
+            <a href="https://t.me/aero720" target="_blank" rel="noopener noreferrer" aria-label="Telegram (@aero720)" class="w-10 h-10 rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface flex items-center justify-center hover:border-light-primary dark:hover:border-dark-primary hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"></path></svg>
+            </a>
+            <a href="https://instagram.com/amir_naderijavid" target="_blank" rel="noopener noreferrer" aria-label="Instagram (@amir_naderijavid)" class="w-10 h-10 rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface flex items-center justify-center hover:border-light-primary dark:hover:border-dark-primary hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+            </a>
+          </div>
+          <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-outline tabular-nums">© 2026 Amirreza Naderijavid.</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Floating Telegram Contact Icon -->
+  <a href="https://t.me/aero720" target="_blank" rel="noopener noreferrer" aria-label="Message Amirreza on Telegram (@aero720)" class="fixed bottom-6 right-6 z-50 w-14 h-14 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary shadow-lg flex items-center justify-center transition-transform duration-state-change ease-state-change hover:scale-110 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
+    <svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"></path>
+    </svg>
+  </a>
+
+  <script>
+    (function () {
+      const toggle = document.getElementById('theme-toggle');
+      const icon = document.getElementById('theme-icon');
+      function syncIcon() {
+        icon.textContent = document.documentElement.classList.contains('dark') ? 'light_mode' : 'dark_mode';
+      }
+      syncIcon();
+      toggle.addEventListener('click', function () {
+        document.documentElement.classList.toggle('dark');
+        try { localStorage.setItem('theme', document.documentElement.classList.contains('dark') ? 'dark' : 'light'); } catch (e) {}
+        syncIcon();
+      });
+
+      const menuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      menuBtn.addEventListener('click', function () {
+        const isHidden = mobileMenu.hasAttribute('hidden');
+        if (isHidden) {
+          mobileMenu.removeAttribute('hidden');
+          menuBtn.setAttribute('aria-expanded', 'true');
+        } else {
+          mobileMenu.setAttribute('hidden', '');
+          menuBtn.setAttribute('aria-expanded', 'false');
+        }
+      });
+
+      // Category filtering
+      const chips = document.querySelectorAll('.filter-chip');
+      const cards = document.querySelectorAll('.article-card');
+      chips.forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          const selected = chip.getAttribute('data-category');
+          chips.forEach(function (c) {
+            c.setAttribute('aria-pressed', 'false');
+            c.classList.remove('bg-light-primary', 'dark:bg-dark-primary', 'text-light-on-primary', 'dark:text-dark-on-primary');
+            c.classList.add('border', 'border-light-outline-variant', 'dark:border-dark-outline-variant', 'bg-light-surface-container-low', 'dark:bg-dark-surface-container-low', 'text-light-on-surface-variant', 'dark:text-dark-on-surface-variant');
+          });
+          chip.setAttribute('aria-pressed', 'true');
+          chip.classList.remove('border', 'border-light-outline-variant', 'dark:border-dark-outline-variant', 'bg-light-surface-container-low', 'dark:bg-dark-surface-container-low', 'text-light-on-surface-variant', 'dark:text-dark-on-surface-variant');
+          chip.classList.add('bg-light-primary', 'dark:bg-dark-primary', 'text-light-on-primary', 'dark:text-dark-on-primary');
+
+          cards.forEach(function (card) {
+            const cat = card.getAttribute('data-category');
+            if (selected === 'all' || cat === selected) {
+              card.removeAttribute('hidden');
+            } else {
+              card.setAttribute('hidden', '');
+            }
+          });
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

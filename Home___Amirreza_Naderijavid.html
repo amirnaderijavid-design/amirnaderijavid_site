@@ -1,0 +1,893 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amirreza Naderijavid — Computer Engineering Student &amp; Personal Journal</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="22c8f9be18abcdd1===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#0057FF',
+        'light-primary': '#0043C8',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0057FF',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#2B303B',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E9ECEF',
+        'light-on-secondary-container': '#111318',
+        'light-surface': '#FFFFFF',
+        'light-surface-container-low': '#F8F9FA',
+        'light-surface-container': '#F1F3F5',
+        'light-surface-container-high': '#E9ECEF',
+        'light-on-surface': '#111318',
+        'light-on-surface-variant': '#495057',
+        'light-outline': '#6C757D',
+        'light-outline-variant': '#DEE2E6',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'dark-primary': '#7AA7FF',
+        'dark-on-primary': '#001A4D',
+        'dark-primary-container': '#0057FF',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#C5CBD6',
+        'dark-on-secondary': '#111318',
+        'dark-secondary-container': '#252A36',
+        'dark-on-secondary-container': '#F4F6F9',
+        'dark-surface': '#0F1115',
+        'dark-surface-container-low': '#161920',
+        'dark-surface-container': '#1C2029',
+        'dark-surface-container-high': '#252A36',
+        'dark-on-surface': '#F4F6F9',
+        'dark-on-surface-variant': '#ADB5BD',
+        'dark-outline': '#8B93A1',
+        'dark-outline-variant': '#2B303B',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Raleway"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-md': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'mono-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '300ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+  <script>
+    try {
+      if (localStorage.getItem('theme') === 'dark') {
+        document.documentElement.classList.add('dark');
+      }
+    } catch (e) {}
+  </script>
+</head>
+<body id="top" class="bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body antialiased selection:bg-accent selection:text-light-on-primary">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Sticky Navigation Bar -->
+    <header class="sticky top-0 z-40 border-b border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface">
+      <div class="max-w-[1200px] mx-auto px-page-margin h-16 flex items-center justify-between gap-gutter-md">
+        <a href="#top" class="font-mono text-label-sm tracking-widest uppercase text-light-on-surface dark:text-dark-on-surface hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change whitespace-nowrap">
+          AMIRREZA NADERIJAVID
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-lg">
+          <a href="#top" class="nav-link font-label text-label-lg text-light-primary dark:text-dark-primary border-b-2 border-light-primary dark:border-dark-primary py-gutter-xs whitespace-nowrap transition-colors duration-state-change">Home</a>
+          <a href="#about" class="nav-link font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface py-gutter-xs whitespace-nowrap transition-colors duration-state-change">About</a>
+          <a href="#education" class="nav-link font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface py-gutter-xs whitespace-nowrap transition-colors duration-state-change">Education</a>
+          <a href="#interests" class="nav-link font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface py-gutter-xs whitespace-nowrap transition-colors duration-state-change">Interests</a>
+          <a href="#journey" class="nav-link font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface py-gutter-xs whitespace-nowrap transition-colors duration-state-change">My Journey</a>
+          <a href="../blog/Blog.html" class="nav-link font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface py-gutter-xs whitespace-nowrap transition-colors duration-state-change">Blog</a>
+          <a href="#contact" class="nav-link font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface py-gutter-xs whitespace-nowrap transition-colors duration-state-change">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <!-- COMPONENT: button-icon (Theme Toggle) -->
+          <button id="theme-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle light or dark mode" class="inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface transition-colors duration-state-change ease-state-change hover:bg-light-surface-container dark:hover:bg-dark-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
+            <span id="theme-icon" class="material-symbols-outlined text-[20px]" aria-hidden="true">dark_mode</span>
+          </button>
+
+          <!-- Mobile Menu Button -->
+          <button id="mobile-menu-btn" type="button" aria-label="Open navigation menu" aria-expanded="false" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface transition-colors duration-state-change hover:bg-light-surface-container dark:hover:bg-dark-surface-container">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobile-menu" hidden class="md:hidden border-t border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface px-page-margin py-gutter-md">
+        <nav aria-label="Mobile navigation" class="flex flex-col gap-gutter-sm">
+          <a href="#top" class="font-label text-label-lg text-light-primary dark:text-dark-primary py-gutter-xs">Home</a>
+          <a href="#about" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant py-gutter-xs">About</a>
+          <a href="#education" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant py-gutter-xs">Education</a>
+          <a href="#interests" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant py-gutter-xs">Interests</a>
+          <a href="#journey" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant py-gutter-xs">My Journey</a>
+          <a href="../blog/Blog.html" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant py-gutter-xs">Blog</a>
+          <a href="#contact" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant py-gutter-xs">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- 1. HERO SECTION -->
+      <section class="max-w-[1200px] mx-auto px-page-margin py-section-sm md:py-section-lg">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl lg:gap-section-sm items-center">
+          <!-- Left Editorial Column -->
+          <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <span data-component-id="typography-label" data-component-type="typography" data-component-variant="label" data-design-text-token="label-sm" class="font-mono text-label-sm uppercase tracking-wider text-light-primary dark:text-dark-primary tabular-nums">
+                UNIVERSITY OF TABRIZ · COMPUTER ENGINEERING
+              </span>
+            </div>
+
+            <!-- COMPONENT: typography-display -->
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface dark:text-dark-on-surface text-balance">Hello, I&#39;m Amirreza.</h1>
+
+            <p class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">
+              Computer Engineering Student <span class="text-light-primary dark:text-dark-primary px-gutter-xs">|</span> Lifelong Learner <span class="text-light-primary dark:text-dark-primary px-gutter-xs">|</span> Kickboxing Enthusiast
+            </p>
+
+            <!-- COMPONENT: typography-body -->
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant max-w-prose text-pretty">Welcome to my personal space. I&#39;m Amirreza Naderijavid, a Computer Engineering student at the University of Tabriz. This website is where I share my academic journey, personal interests, experiences, and thoughts about life, technology, and personal growth.</p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+              <!-- COMPONENT: button-primary -->
+              <a href="#journey" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-DEFAULT bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container dark:hover:bg-dark-primary-container dark:hover:text-dark-on-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
+                <span data-design-text-token="label-lg">Explore My Journey</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_downward</span>
+              </a>
+
+              <!-- COMPONENT: button-secondary -->
+              <a href="#contact" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-DEFAULT border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container dark:hover:bg-dark-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
+                <span data-design-text-token="label-lg">Get in Touch</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Editorial Portrait Frame -->
+          <div class="lg:col-span-5">
+            <div class="relative p-gutter-md rounded-lg border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low">
+              <!-- Subtle electric blue corner accents -->
+              <div class="absolute top-0 left-0 w-6 h-6 border-t-2 border-l-2 border-light-primary dark:border-dark-primary rounded-tl-lg pointer-events-none"></div>
+              <div class="absolute bottom-0 right-0 w-6 h-6 border-b-2 border-r-2 border-light-primary dark:border-dark-primary rounded-br-lg pointer-events-none"></div>
+
+              <div id="portrait-frame" class="relative aspect-[3/4] w-full rounded-DEFAULT bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDbhAaQKtqm9gcxixHA3IJDP9YUI86sXYQFqlBntBwgxXcH0c36sj-bHNlZGZCL3RdB1uEkrFV87DBrwdU0Vl8C9bfHiJ90BWZAHnpnqTuGKpXj1dg3brHLkQyJRwYBscW_bumpCtVNICjZnkcB-yko-1s3CuZ4AZwP4Mds4dTcZwg7FIGTAJWDsHsoMMF1GyvW0b08I2GoGNY6i9Aq8zccpoaoLLTluqfPaZ66zGHVtKEGyuDqMYjAjA" alt="Portrait of Amirreza Naderijavid" class="w-full h-full object-cover object-top" data-stitch-original-src="1cfa710619389be2===../../uploads/3-5727fe.jpg">
+              </div>
+
+              <div class="mt-gutter-sm flex items-center justify-between px-gutter-xs">
+                <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">AMIRREZA NADERIJAVID</span>
+                <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">SARAB · TABRIZ</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. ABOUT ME SECTION -->
+      <section id="about" class="border-t border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low py-section-sm md:py-section-lg">
+        <div class="max-w-[1200px] mx-auto px-page-margin">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+            <div class="lg:col-span-4 flex flex-col gap-gutter-sm">
+              <span class="font-mono text-label-sm uppercase tracking-wider text-light-primary dark:text-dark-primary">01 · ABOUT ME</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface dark:text-dark-on-surface text-balance">
+                Background &amp; Identity
+              </h2>
+            </div>
+
+            <div class="lg:col-span-8 flex flex-col gap-gutter-xl">
+              <div class="flex flex-col gap-gutter-md max-w-prose">
+                <p class="font-body text-body-lg text-light-on-surface dark:text-dark-on-surface text-pretty">
+                  I was born on February 8, 2007, in Sarab, Iran—a city that shaped my early curiosity and work ethic. During my high school years at Ayatollah Malakouti High School, I focused on Mathematics and Physics, developing a structured way of thinking and a lasting appreciation for analytical problem-solving.
+                </p>
+                <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">
+                  Following the university entrance examination, I was admitted to the Computer Engineering program at the University of Tabriz, where I am currently in my third semester. Alongside my academic path, I value continuous self-improvement, physical discipline, and documenting the ideas and experiences that shape who I am becoming.
+                </p>
+              </div>
+
+              <!-- Structured Personal Fact Grid -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-md pt-gutter-md border-t border-light-outline-variant dark:border-dark-outline-variant">
+                <div class="flex flex-col gap-gutter-xs p-gutter-md rounded-DEFAULT bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant">
+                  <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-outline">FULL NAME</span>
+                  <span class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Amirreza Naderijavid</span>
+                </div>
+                <div class="flex flex-col gap-gutter-xs p-gutter-md rounded-DEFAULT bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant">
+                  <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-outline">DATE OF BIRTH</span>
+                  <span class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface tabular-nums">February 8, 2007</span>
+                </div>
+                <div class="flex flex-col gap-gutter-xs p-gutter-md rounded-DEFAULT bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant">
+                  <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-outline">HOMETOWN</span>
+                  <span class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Sarab, Iran</span>
+                </div>
+                <div class="flex flex-col gap-gutter-xs p-gutter-md rounded-DEFAULT bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant">
+                  <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-outline">HIGH SCHOOL</span>
+                  <span class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Ayatollah Malakouti</span>
+                </div>
+                <div class="flex flex-col gap-gutter-xs p-gutter-md rounded-DEFAULT bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant">
+                  <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-outline">UNIVERSITY</span>
+                  <span class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">University of Tabriz</span>
+                </div>
+                <div class="flex flex-col gap-gutter-xs p-gutter-md rounded-DEFAULT bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant">
+                  <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-outline">CURRENT STATUS</span>
+                  <span class="font-title text-title-md text-light-primary dark:text-dark-primary">Computer Eng. · 3rd Sem</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. EDUCATION SECTION -->
+      <section id="education" class="border-t border-light-outline-variant dark:border-dark-outline-variant py-section-sm md:py-section-lg">
+        <div class="max-w-[1200px] mx-auto px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm max-w-prose">
+            <span class="font-mono text-label-sm uppercase tracking-wider text-light-primary dark:text-dark-primary">02 · EDUCATION</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface dark:text-dark-on-surface text-balance">
+              My Academic Journey
+            </h2>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+              From foundational mathematics and physics in Sarab to undergraduate Computer Engineering in Tabriz.
+            </p>
+          </div>
+
+          <!-- Academic Timeline Cards -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+            <!-- COMPONENT: card-elevated (High School) -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-md bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="relative aspect-[16/9] w-full rounded-DEFAULT bg-light-surface dark:bg-dark-surface border border-dashed border-light-outline dark:border-dark-outline overflow-hidden flex flex-col items-center justify-center p-gutter-md text-center">
+                  <img id="highschool-preview" src alt="Ayatollah Malakouti High School" hidden class="w-full h-full object-cover">
+                  <div id="highschool-placeholder" class="flex flex-col items-center gap-gutter-sm">
+                    <span class="font-mono text-label-sm uppercase tracking-wider text-light-primary dark:text-dark-primary">HIGH SCHOOL PHOTO</span>
+                    <label class="cursor-pointer inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-DEFAULT bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface font-label text-label-lg hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change">
+                      <span class="material-symbols-outlined text-[18px] text-light-primary dark:text-dark-primary" aria-hidden="true">add_a_photo</span>
+                      <span>Upload High School Photo</span>
+                      <input id="highschool-photo-input" type="file" accept="image/*" class="sr-only">
+                    </label>
+                  </div>
+                </div>
+
+                <header class="flex items-start justify-between gap-gutter-md">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span data-design-text-token="label-sm" class="font-mono text-label-sm text-light-primary dark:text-dark-primary">HIGH SCHOOL · COMPLETED</span>
+                    <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Ayatollah Malakouti High School</h3>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Sarab, Iran</p>
+                  </div>
+                  <div class="w-10 h-10 rounded-DEFAULT bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-[20px] text-light-primary dark:text-dark-primary" aria-hidden="true">school</span>
+                  </div>
+                </header>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">
+                  Specialized in <strong class="font-semibold text-light-on-surface dark:text-dark-on-surface">Mathematics and Physics</strong>, building the analytical rigor required for engineering studies and the national university entrance examination.
+                </p>
+              </div>
+              <div class="pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between">
+                <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-outline">TRACK: MATH &amp; PHYSICS</span>
+                <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-outline">EDITABLE DATES</span>
+              </div>
+            </article>
+
+            <!-- COMPONENT: card-elevated (University) -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-md bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-primary dark:border-dark-primary">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="relative aspect-[16/9] w-full rounded-DEFAULT bg-light-surface dark:bg-dark-surface border border-dashed border-light-outline dark:border-dark-outline overflow-hidden flex flex-col items-center justify-center p-gutter-md text-center">
+                  <img id="university-preview" src alt="University of Tabriz" hidden class="w-full h-full object-cover">
+                  <div id="university-placeholder" class="flex flex-col items-center gap-gutter-sm">
+                    <span class="font-mono text-label-sm uppercase tracking-wider text-light-primary dark:text-dark-primary">UNIVERSITY PHOTO</span>
+                    <label class="cursor-pointer inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-DEFAULT bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface font-label text-label-lg hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change">
+                      <span class="material-symbols-outlined text-[18px] text-light-primary dark:text-dark-primary" aria-hidden="true">add_a_photo</span>
+                      <span>Upload University Photo</span>
+                      <input id="university-photo-input" type="file" accept="image/*" class="sr-only">
+                    </label>
+                  </div>
+                </div>
+
+                <header class="flex items-start justify-between gap-gutter-md">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span data-design-text-token="label-sm" class="font-mono text-label-sm text-light-primary dark:text-dark-primary">UNIVERSITY · 3RD SEMESTER</span>
+                    <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">University of Tabriz</h3>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Tabriz, Iran</p>
+                  </div>
+                  <div class="w-10 h-10 rounded-DEFAULT bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-[20px]" aria-hidden="true">account_balance</span>
+                  </div>
+                </header>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">
+                  Studying <strong class="font-semibold text-light-on-surface dark:text-dark-on-surface">Computer Engineering</strong>, currently in the 3rd semester—exploring foundational computing principles, engineering mindset, and academic growth.
+                </p>
+              </div>
+              <div class="pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between">
+                <span class="font-mono text-label-sm text-light-primary dark:text-dark-primary">B.SC. COMPUTER ENGINEERING</span>
+                <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-outline">IN PROGRESS</span>
+              </div>
+            </article>
+          </div>
+
+          <!-- Editable Future Academic Areas -->
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md">
+            <div class="p-gutter-lg rounded-md border border-dashed border-light-outline dark:border-dark-outline bg-light-surface dark:bg-dark-surface flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between">
+                <span class="font-mono text-label-sm text-light-primary dark:text-dark-primary">EDITABLE SLOT</span>
+                <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant dark:text-dark-outline" aria-hidden="true">emoji_events</span>
+              </div>
+              <h3 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Academic Achievements</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Reserved space for future honors, dean&#39;s list recognitions, and academic milestones.</p>
+            </div>
+
+            <div class="p-gutter-lg rounded-md border border-dashed border-light-outline dark:border-dark-outline bg-light-surface dark:bg-dark-surface flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between">
+                <span class="font-mono text-label-sm text-light-primary dark:text-dark-primary">EDITABLE SLOT</span>
+                <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant dark:text-dark-outline" aria-hidden="true">deployed_code</span>
+              </div>
+              <h3 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Engineering Projects</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Reserved space for upcoming university coursework, research, and personal builds.</p>
+            </div>
+
+            <div class="p-gutter-lg rounded-md border border-dashed border-light-outline dark:border-dark-outline bg-light-surface dark:bg-dark-surface flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between">
+                <span class="font-mono text-label-sm text-light-primary dark:text-dark-primary">EDITABLE SLOT</span>
+                <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant dark:text-dark-outline" aria-hidden="true">verified</span>
+              </div>
+              <h3 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Certifications</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Reserved space for verified technical courses, workshops, and credentials.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. INTERESTS & LIFESTYLE SECTION -->
+      <section id="interests" class="border-t border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low py-section-sm md:py-section-lg">
+        <div class="max-w-[1200px] mx-auto px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm max-w-prose">
+            <span class="font-mono text-label-sm uppercase tracking-wider text-light-primary dark:text-dark-primary">03 · INTERESTS &amp; LIFESTYLE</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface dark:text-dark-on-surface text-balance">
+              Discipline, Mind &amp; Craft
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-xl items-stretch">
+            <!-- Kickboxing Card -->
+            <article class="h-full flex flex-col rounded-md overflow-hidden bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant">
+              <div class="aspect-[4/3] w-full overflow-hidden bg-light-surface-container-high dark:bg-dark-surface-container-high">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCy2QPsVS0k65EPQQ1YfBEzofa0uQ5O89NXnsB5jfXabaG-57LiAm-KDRR3rIpuFD3GhH-nhGX80HF5Sozgfbq3O_j3sYex74lRfTS4HWI_yR5r0fMkPTxYT8BwKVS8fjxEHqsTPimr754x7nfF-MipEyuAkQ0vohker2O5CI4i_RHjrvRBfeqI1RYhFKoX4hNb8kcyD8YIKdQTp1YneRSHW2pS8fSOSfQQ-ckDd210VfbshDO32Xy47YU" alt="Amirreza Naderijavid in the kickboxing ring with his hand raised" class="w-full h-full object-cover object-center transition-transform duration-surface-enter hover:scale-105" data-stitch-original-src="b1d473406ed689e8===../../uploads/4-e77f53.jpg">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-md flex-1">
+                <div class="flex items-center justify-between">
+                  <span class="font-mono text-label-sm uppercase tracking-wider text-light-primary dark:text-dark-primary">ATHLETIC DISCIPLINE</span>
+                  <span class="material-symbols-outlined text-[20px] text-light-primary dark:text-dark-primary" aria-hidden="true">sports_mma</span>
+                </div>
+                <h3 class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface">Kickboxing &amp; Active Lifestyle</h3>
+                <blockquote class="font-body text-body-lg text-light-on-surface dark:text-dark-on-surface border-l-2 border-light-primary dark:border-dark-primary pl-gutter-md text-pretty">
+                  &#34;Beyond academics and technology, I have a passion for kickboxing. Through sports, I have learned the importance of discipline, consistency, focus, and mental strength.&#34;
+                </blockquote>
+                <div class="mt-auto pt-gutter-sm flex flex-wrap gap-gutter-sm">
+                  <span class="font-mono text-label-sm px-gutter-sm py-gutter-xs rounded-sm bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface-variant dark:text-dark-on-surface-variant">DISCIPLINE</span>
+                  <span class="font-mono text-label-sm px-gutter-sm py-gutter-xs rounded-sm bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface-variant dark:text-dark-on-surface-variant">CONSISTENCY</span>
+                  <span class="font-mono text-label-sm px-gutter-sm py-gutter-xs rounded-sm bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface-variant dark:text-dark-on-surface-variant">MENTAL STRENGTH</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Technology & Learning Card -->
+            <article class="h-full flex flex-col rounded-md overflow-hidden bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant">
+              <div class="aspect-[4/3] w-full overflow-hidden bg-light-surface-container-high dark:bg-dark-surface-container-high">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBhw7etYOGohiDTEXCNDzCIh3CISOHUmIc8POU1eC2_8rL3I_54ULuvArF8rnAHBQreE_THr7pMRGnMIPtKWDnU1iFsojmOgOMaF7YH9_yOtZ2avv6QhVSzFU6lUmmmoZUvmSQ7JSIfQ3JyMCjuRyaSwaK4colSlIxWPmGFG5viLKr42e7TI2jLvYfnKHhnfHcks4V07v8V_7EMaC4C4r_vNcankevZq9vu-H916wgPfJ_btdyOB6S8FA" alt="University lecture hall during a mathematics and engineering class" class="w-full h-full object-cover object-center transition-transform duration-surface-enter hover:scale-105" data-stitch-original-src="994f7b05c9aab8b3===../../uploads/7-063e80.jpg">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-md flex-1">
+                <div class="flex items-center justify-between">
+                  <span class="font-mono text-label-sm uppercase tracking-wider text-light-primary dark:text-dark-primary">INTELLECTUAL CURIOSITY</span>
+                  <span class="material-symbols-outlined text-[20px] text-light-primary dark:text-dark-primary" aria-hidden="true">memory</span>
+                </div>
+                <h3 class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface">Technology &amp; Lifelong Learning</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">
+                  As a Computer Engineering student, I am driven by how technology shapes the modern world and how structured engineering thinking applies to everyday life. I treat every semester as an opportunity to learn deliberately, ask better questions, and grow steadily.
+                </p>
+                <div class="mt-auto pt-gutter-sm flex flex-wrap gap-gutter-sm">
+                  <span class="font-mono text-label-sm px-gutter-sm py-gutter-xs rounded-sm bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface-variant dark:text-dark-on-surface-variant">COMPUTER ENGINEERING</span>
+                  <span class="font-mono text-label-sm px-gutter-sm py-gutter-xs rounded-sm bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface-variant dark:text-dark-on-surface-variant">CONTINUOUS LEARNING</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. MY JOURNEY (INTERACTIVE TIMELINE) -->
+      <section id="journey" class="border-t border-light-outline-variant dark:border-dark-outline-variant py-section-sm md:py-section-lg">
+        <div class="max-w-[1200px] mx-auto px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm max-w-prose">
+              <span class="font-mono text-label-sm uppercase tracking-wider text-light-primary dark:text-dark-primary">04 · MY JOURNEY</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface dark:text-dark-on-surface text-balance">
+                Interactive Timeline
+              </h2>
+              <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                Select any milestone below to explore the chapters of my story. Dates and achievements remain editable as new chapters unfold.
+              </p>
+            </div>
+            <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-outline">7 MILESTONES · CLICK TO INSPECT</span>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+            <!-- Milestone Selector List -->
+            <div class="lg:col-span-5 flex flex-col gap-gutter-sm" role="tablist" aria-label="Journey milestones">
+              <button type="button" role="tab" aria-selected="true" data-stage="0" class="journey-tab text-left flex items-center justify-between gap-gutter-md p-gutter-md rounded-DEFAULT border border-light-primary dark:border-dark-primary bg-light-surface-container-low dark:bg-dark-surface-container-low transition-colors duration-state-change">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-label-sm text-light-primary dark:text-dark-primary">STAGE 01 · SARAB, IRAN</span>
+                  <span class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">High School Years</span>
+                </div>
+                <span class="material-symbols-outlined text-[18px] text-light-primary dark:text-dark-primary" aria-hidden="true">chevron_right</span>
+              </button>
+
+              <button type="button" role="tab" aria-selected="false" data-stage="1" class="journey-tab text-left flex items-center justify-between gap-gutter-md p-gutter-md rounded-DEFAULT border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-outline">STAGE 02 · FOUNDATION</span>
+                  <span class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Mathematics &amp; Physics Education</span>
+                </div>
+                <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant dark:text-dark-outline" aria-hidden="true">chevron_right</span>
+              </button>
+
+              <button type="button" role="tab" aria-selected="false" data-stage="2" class="journey-tab text-left flex items-center justify-between gap-gutter-md p-gutter-md rounded-DEFAULT border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-outline">STAGE 03 · PREPARATION</span>
+                  <span class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">University Entrance Journey</span>
+                </div>
+                <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant dark:text-dark-outline" aria-hidden="true">chevron_right</span>
+              </button>
+
+              <button type="button" role="tab" aria-selected="false" data-stage="3" class="journey-tab text-left flex items-center justify-between gap-gutter-md p-gutter-md rounded-DEFAULT border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-outline">STAGE 04 · TABRIZ</span>
+                  <span class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Admission to University of Tabriz</span>
+                </div>
+                <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant dark:text-dark-outline" aria-hidden="true">chevron_right</span>
+              </button>
+
+              <button type="button" role="tab" aria-selected="false" data-stage="4" class="journey-tab text-left flex items-center justify-between gap-gutter-md p-gutter-md rounded-DEFAULT border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-outline">STAGE 05 · CURRENT</span>
+                  <span class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Computer Engineering Studies</span>
+                </div>
+                <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant dark:text-dark-outline" aria-hidden="true">chevron_right</span>
+              </button>
+
+              <button type="button" role="tab" aria-selected="false" data-stage="5" class="journey-tab text-left flex items-center justify-between gap-gutter-md p-gutter-md rounded-DEFAULT border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-outline">STAGE 06 · LIFESTYLE</span>
+                  <span class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Kickboxing &amp; Personal Interests</span>
+                </div>
+                <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant dark:text-dark-outline" aria-hidden="true">chevron_right</span>
+              </button>
+
+              <button type="button" role="tab" aria-selected="false" data-stage="6" class="journey-tab text-left flex items-center justify-between gap-gutter-md p-gutter-md rounded-DEFAULT border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-outline">STAGE 07 · HORIZON</span>
+                  <span class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Future Goals</span>
+                </div>
+                <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant dark:text-dark-outline" aria-hidden="true">chevron_right</span>
+              </button>
+            </div>
+
+            <!-- Active Milestone Detail Panel -->
+            <div class="lg:col-span-7 p-gutter-xl rounded-md bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-lg">
+              <div class="flex items-center justify-between gap-gutter-md border-b border-light-outline-variant dark:border-dark-outline-variant pb-gutter-md">
+                <span id="journey-stage-tag" class="font-mono text-label-sm uppercase tracking-wider text-light-primary dark:text-dark-primary">STAGE 01 · SARAB, IRAN</span>
+                <span id="journey-stage-date" class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-outline">[Editable Date]</span>
+              </div>
+              <h3 id="journey-stage-title" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface dark:text-dark-on-surface">
+                High School Years at Ayatollah Malakouti
+              </h3>
+              <p id="journey-stage-desc" class="font-body text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">
+                Growing up in Sarab, Iran, my high school years at Ayatollah Malakouti High School laid the groundwork for my academic discipline, curiosity, and long-term focus.
+              </p>
+              <div class="p-gutter-md rounded-DEFAULT bg-light-surface dark:bg-dark-surface border border-dashed border-light-outline dark:border-dark-outline flex flex-col gap-gutter-xs">
+                <span class="font-mono text-label-sm text-light-primary dark:text-dark-primary">EDITABLE ACHIEVEMENT NOTE</span>
+                <p id="journey-stage-note" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant text-balance">
+                  Add specific high school memories, milestones, or personal highlights here whenever ready.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. BLOG PREVIEW SECTION -->
+      <section class="border-t border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low py-section-sm md:py-section-lg">
+        <div class="max-w-[1200px] mx-auto px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm max-w-prose">
+              <span class="font-mono text-label-sm uppercase tracking-wider text-light-primary dark:text-dark-primary">05 · DIGITAL JOURNAL</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface dark:text-dark-on-surface text-balance">
+                Recent Reflections
+              </h2>
+            </div>
+            <a href="../blog/Blog.html" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary dark:text-dark-primary hover:underline whitespace-nowrap">
+              <span>Explore All Articles</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <!-- COMPONENT: card-interactive -->
+            <a href="../article/Article.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full group flex flex-col gap-gutter-md p-gutter-md rounded-md bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant transition-colors duration-state-change ease-state-change hover:border-light-primary dark:hover:border-dark-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
+              <div class="w-full h-44 rounded-DEFAULT bg-light-surface-container-high dark:bg-dark-surface-container-high overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCaslrWB4HGuCrVcXxZ36GZRFR4QrOOx2ptbxeqSxMcTp-8obZO0NMmujNSDdDYqeHYeIGTqS1wE1785Q6PofDR8vgQYr3-EDVU9pFsjV6k6cfWf16OqvA_O4b19rAHj-6VNWnYh932Pn9fEhdTo7AmzcRBwiuef9nwdsyBEnqxrsEdeJdbw00hH9dBZEZV23StDsAhfX371TPvGuB8ilnrlE6H83SNrnPkNQv4g9bK31vjPSwclQq5Ew" alt="Minimalist heavy bag chain and geometric shadow" class="w-full h-full object-cover" data-stitch-original-src="3882e6d9ae0f4804===../../images/blog_discipline.jpg">
+              </div>
+              <header class="flex flex-col gap-gutter-xs px-gutter-xs flex-1">
+                <span data-design-text-token="label-sm" class="font-mono text-label-sm text-light-primary dark:text-dark-primary tabular-nums">SPORTS &amp; FITNESS · 4 MIN READ</span>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface group-hover:text-light-primary dark:group-hover:text-dark-primary transition-colors duration-state-change">Discipline on the Mat, Focus at the Desk</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">How consistent kickboxing training reinforces mental clarity and academic resilience.</p>
+              </header>
+              <div class="px-gutter-xs pt-gutter-xs border-t border-light-outline-variant dark:border-dark-outline-variant">
+                <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-outline tabular-nums">Dec 12, 2026</span>
+              </div>
+            </a>
+
+            <a href="../article/Article.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full group flex flex-col gap-gutter-md p-gutter-md rounded-md bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant transition-colors duration-state-change ease-state-change hover:border-light-primary dark:hover:border-dark-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
+              <div class="w-full h-44 rounded-DEFAULT bg-light-surface-container-high dark:bg-dark-surface-container-high overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrD4i2rtdF5GPLFpH3SzVJA0wt-BmpcOG3xFXQo1vO0gBdRybcfS4sns4Wl2EE9l8HgmVKo5ie4yAhOnEIAd9ngKw5N2jJhqlmKpQCrRbOjv6Dc64pbML2dKRPJK9wD943eHWFOtNn4leTtITHHZfYuOckvhA5Tr9a5JUUEfGq43igWJ02y7uvco41TXFOkTssmhrKoI_YP2OV0zH-uB1JAHlUm9Qr6Xx00n6YtCIOWPA7whJ00" alt="Quiet modern university library reading room" class="w-full h-full object-cover" data-stitch-original-src="0f24a5a34c5472ab===../../images/blog_tabriz.jpg">
+              </div>
+              <header class="flex flex-col gap-gutter-xs px-gutter-xs flex-1">
+                <span data-design-text-token="label-sm" class="font-mono text-label-sm text-light-primary dark:text-dark-primary tabular-nums">UNIVERSITY LIFE · 5 MIN READ</span>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface group-hover:text-light-primary dark:group-hover:text-dark-primary transition-colors duration-state-change">Notes from the Third Semester in Tabriz</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Reflections on transitioning from high school in Sarab to Computer Engineering at university.</p>
+              </header>
+              <div class="px-gutter-xs pt-gutter-xs border-t border-light-outline-variant dark:border-dark-outline-variant">
+                <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-outline tabular-nums">Nov 28, 2026</span>
+              </div>
+            </a>
+
+            <a href="../article/Article.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full group flex flex-col gap-gutter-md p-gutter-md rounded-md bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant transition-colors duration-state-change ease-state-change hover:border-light-primary dark:hover:border-dark-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
+              <div class="w-full h-44 rounded-DEFAULT bg-light-surface-container-high dark:bg-dark-surface-container-high overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCL3-LRZtxXGRPIvIagLrNXkMHxtJPff4G0yQ2hPFAfyK1rVtyG4I0aeY9uZXQUCUJjzOrK5ePSkQvB_pKxc6bGS40I2JcUbjWf34Jn2-DT6F20g73jJYMP3Qb2ub5YUSz0V-h5J7_Oe-EsxbLMmBJMFJcYUc0wL3bsKy87eFwl4lkbs01ijnikpAwmEtieXm1h_BQGjRcD1iX96a88bVgZt03yMeHZ1wEFoNHX9bgXP7ER8BvV" alt="Engineering sketch paper and technical pen" class="w-full h-full object-cover" data-stitch-original-src="1c29c5fe1ad22ed9===../../images/blog_learning.jpg">
+              </div>
+              <header class="flex flex-col gap-gutter-xs px-gutter-xs flex-1">
+                <span data-design-text-token="label-sm" class="font-mono text-label-sm text-light-primary dark:text-dark-primary tabular-nums">PERSONAL DEVELOPMENT · 3 MIN READ</span>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface group-hover:text-light-primary dark:group-hover:text-dark-primary transition-colors duration-state-change">Building a Habit of Lifelong Learning</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Why curiosity, patience, and daily consistency matter more than short bursts of motivation.</p>
+              </header>
+              <div class="px-gutter-xs pt-gutter-xs border-t border-light-outline-variant dark:border-dark-outline-variant">
+                <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-outline tabular-nums">Nov 10, 2026</span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. CONTACT & SOCIAL MEDIA SECTION -->
+      <section id="contact" class="border-t border-light-outline-variant dark:border-dark-outline-variant py-section-sm md:py-section-lg">
+        <div class="max-w-[1200px] mx-auto px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm max-w-prose">
+            <span class="font-mono text-label-sm uppercase tracking-wider text-light-primary dark:text-dark-primary">06 · CONTACT</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface dark:text-dark-on-surface text-balance">
+              Let&#39;s Connect
+            </h2>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+              Whether you want to discuss Computer Engineering, student life at the University of Tabriz, or kickboxing, feel free to reach out directly.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+            <!-- Telegram Card (Primary) -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full flex flex-col justify-between gap-gutter-lg p-gutter-lg rounded-md bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant">
+              <header class="flex items-start justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-label-sm text-light-primary dark:text-dark-primary">DIRECT MESSAGING</span>
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Telegram</h3>
+                  <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">@aero720</p>
+                </div>
+                <div class="w-10 h-10 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"></path></svg>
+                </div>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                Fastest way to reach me for conversations, ideas, or academic connections.
+              </p>
+              <footer>
+                <!-- COMPONENT: button-with-icon -->
+                <a href="https://t.me/aero720" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-DEFAULT bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container dark:hover:bg-dark-primary-container dark:hover:text-dark-on-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"></path></svg>
+                  <span data-design-text-token="label-lg">Contact Me on Telegram</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- Instagram Card -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full flex flex-col justify-between gap-gutter-lg p-gutter-lg rounded-md bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant">
+              <header class="flex items-start justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-outline">SOCIAL PROFILE</span>
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Instagram</h3>
+                  <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">@amir_naderijavid</p>
+                </div>
+                <a href="https://instagram.com/amir_naderijavid" target="_blank" rel="noopener noreferrer" aria-label="Amirreza Naderijavid on Instagram" class="w-10 h-10 rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface flex items-center justify-center shrink-0 hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change">
+                  <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                </a>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                Follow snapshots of everyday life, training, and university moments.
+              </p>
+              <footer>
+                <a href="https://instagram.com/amir_naderijavid" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-DEFAULT border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container dark:hover:bg-dark-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
+                  <span data-design-text-token="label-lg">Follow @amir_naderijavid</span>
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">open_in_new</span>
+                </a>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low pb-24 md:pb-0">
+      <div class="max-w-[1200px] mx-auto px-page-margin py-section-sm flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-mono text-label-sm tracking-widest uppercase text-light-on-surface dark:text-dark-on-surface">AMIRREZA NADERIJAVID</span>
+          <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">&#34;Learning, Growing, and Building My Future.&#34;</p>
+        </div>
+
+        <div class="flex flex-col sm:flex-row items-start sm:items-center gap-gutter-lg">
+          <div class="flex items-center gap-gutter-sm">
+            <a href="https://t.me/aero720" target="_blank" rel="noopener noreferrer" aria-label="Telegram (@aero720)" class="w-10 h-10 rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface flex items-center justify-center hover:border-light-primary dark:hover:border-dark-primary hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"></path></svg>
+            </a>
+            <a href="https://instagram.com/amir_naderijavid" target="_blank" rel="noopener noreferrer" aria-label="Instagram (@amir_naderijavid)" class="w-10 h-10 rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface flex items-center justify-center hover:border-light-primary dark:hover:border-dark-primary hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+            </a>
+          </div>
+          <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-outline tabular-nums">© 2026 Amirreza Naderijavid.</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Floating Telegram Contact Icon (Always visible while scrolling) -->
+  <a href="https://t.me/aero720" target="_blank" rel="noopener noreferrer" aria-label="Message Amirreza on Telegram (@aero720)" class="fixed bottom-6 right-6 z-50 w-14 h-14 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary shadow-lg flex items-center justify-center transition-transform duration-state-change ease-state-change hover:scale-110 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
+    <svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"></path>
+    </svg>
+  </a>
+
+  <script>
+    // Theme toggle
+    (function () {
+      const toggle = document.getElementById('theme-toggle');
+      const icon = document.getElementById('theme-icon');
+      function syncIcon() {
+        const isDark = document.documentElement.classList.contains('dark');
+        icon.textContent = isDark ? 'light_mode' : 'dark_mode';
+      }
+      syncIcon();
+      toggle.addEventListener('click', function () {
+        document.documentElement.classList.toggle('dark');
+        const isDark = document.documentElement.classList.contains('dark');
+        try { localStorage.setItem('theme', isDark ? 'dark' : 'light'); } catch (e) {}
+        syncIcon();
+      });
+
+      // Mobile menu toggle
+      const menuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      menuBtn.addEventListener('click', function () {
+        const isHidden = mobileMenu.hasAttribute('hidden');
+        if (isHidden) {
+          mobileMenu.removeAttribute('hidden');
+          menuBtn.setAttribute('aria-expanded', 'true');
+        } else {
+          mobileMenu.setAttribute('hidden', '');
+          menuBtn.setAttribute('aria-expanded', 'false');
+        }
+      });
+
+      // Smooth scroll & active state for same-page hash links
+      const navLinks = document.querySelectorAll('header nav .nav-link');
+      document.querySelectorAll('a[href^="#"]').forEach(function (anchor) {
+        anchor.addEventListener('click', function (e) {
+          const targetId = anchor.getAttribute('href').slice(1);
+          const target = document.getElementById(targetId);
+          if (!target) return;
+          e.preventDefault();
+          const headerOffset = 72;
+          const topPos = targetId === 'top' ? 0 : target.getBoundingClientRect().top + window.pageYOffset - headerOffset;
+          window.scrollTo({ top: topPos, behavior: 'smooth' });
+
+          if (!mobileMenu.hasAttribute('hidden')) {
+            mobileMenu.setAttribute('hidden', '');
+            menuBtn.setAttribute('aria-expanded', 'false');
+          }
+
+          navLinks.forEach(function (link) {
+            const matches = link.getAttribute('href') === '#' + targetId;
+            if (matches) {
+              link.classList.add('text-light-primary', 'dark:text-dark-primary', 'border-b-2', 'border-light-primary', 'dark:border-dark-primary');
+              link.classList.remove('text-light-on-surface-variant', 'dark:text-dark-on-surface-variant');
+            } else {
+              link.classList.remove('text-light-primary', 'dark:text-dark-primary', 'border-b-2', 'border-light-primary', 'dark:border-dark-primary');
+              link.classList.add('text-light-on-surface-variant', 'dark:text-dark-on-surface-variant');
+            }
+          });
+        });
+      });
+
+      // Interactive Journey Timeline
+      const stages = [
+        {
+          tag: 'STAGE 01 · SARAB, IRAN',
+          date: '[Editable Date]',
+          title: 'High School Years at Ayatollah Malakouti',
+          desc: 'Growing up in Sarab, Iran, my high school years at Ayatollah Malakouti High School laid the groundwork for my academic discipline, curiosity, and long-term focus.',
+          note: 'Add specific high school memories, milestones, or personal highlights here whenever ready.'
+        },
+        {
+          tag: 'STAGE 02 · FOUNDATION',
+          date: '[Editable Date]',
+          title: 'Mathematics & Physics Education',
+          desc: 'Specializing in Mathematics and Physics strengthened my analytical thinking, structured problem-solving, and preparation for technical university studies.',
+          note: 'Space reserved for favorite subjects, academic competitions, or key takeaways.'
+        },
+        {
+          tag: 'STAGE 03 · PREPARATION',
+          date: '[Editable Date]',
+          title: 'University Entrance Journey',
+          desc: 'Preparing for and participating in the national university entrance examination tested my patience, daily consistency, and ability to stay focused under pressure.',
+          note: 'Add personal reflections or study milestones from your exam preparation.'
+        },
+        {
+          tag: 'STAGE 04 · TABRIZ',
+          date: '[Editable Date]',
+          title: 'Admission to the University of Tabriz',
+          desc: 'Being admitted to the Computer Engineering program at the University of Tabriz marked a defining new chapter—moving into a vibrant academic community.',
+          note: 'Space reserved for your first-week impressions or campus milestones.'
+        },
+        {
+          tag: 'STAGE 05 · CURRENT',
+          date: '3rd Semester · Present',
+          title: 'Computer Engineering Studies',
+          desc: 'Currently in my third semester of Computer Engineering, building a deeper understanding of computing systems while developing lifelong learning habits.',
+          note: 'Update each semester with new coursework, projects, and academic achievements.'
+        },
+        {
+          tag: 'STAGE 06 · LIFESTYLE',
+          date: 'Ongoing',
+          title: 'Kickboxing & Personal Interests',
+          desc: 'Beyond academics and technology, practicing kickboxing keeps me grounded—teaching discipline, consistency, focus, and mental strength every week.',
+          note: 'Add training milestones, personal records, or reflections from the gym.'
+        },
+        {
+          tag: 'STAGE 07 · HORIZON',
+          date: '[Editable Future Target]',
+          title: 'Future Goals & Ambitions',
+          desc: 'Continuing to grow as an engineer, thinker, and athlete—building meaningful projects, expanding my knowledge, and contributing to work that matters.',
+          note: 'Edit this space as your short-term and long-term ambitions evolve.'
+        }
+      ];
+
+      const tabs = document.querySelectorAll('.journey-tab');
+      const tagEl = document.getElementById('journey-stage-tag');
+      const dateEl = document.getElementById('journey-stage-date');
+      const titleEl = document.getElementById('journey-stage-title');
+      const descEl = document.getElementById('journey-stage-desc');
+      const noteEl = document.getElementById('journey-stage-note');
+
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          const idx = Number(tab.getAttribute('data-stage'));
+          const data = stages[idx];
+          if (!data) return;
+
+          tabs.forEach(function (t) {
+            t.setAttribute('aria-selected', 'false');
+            t.classList.remove('border-light-primary', 'dark:border-dark-primary', 'bg-light-surface-container-low', 'dark:bg-dark-surface-container-low');
+            t.classList.add('border-light-outline-variant', 'dark:border-dark-outline-variant', 'bg-light-surface', 'dark:bg-dark-surface');
+          });
+          tab.setAttribute('aria-selected', 'true');
+          tab.classList.remove('border-light-outline-variant', 'dark:border-dark-outline-variant', 'bg-light-surface', 'dark:bg-dark-surface');
+          tab.classList.add('border-light-primary', 'dark:border-dark-primary', 'bg-light-surface-container-low', 'dark:bg-dark-surface-container-low');
+
+          tagEl.textContent = data.tag;
+          dateEl.textContent = data.date;
+          titleEl.textContent = data.title;
+          descEl.textContent = data.desc;
+          noteEl.textContent = data.note;
+        });
+      });
+
+      // Interactive Education photo upload & preview
+      function bindPhotoPreview(inputId, previewId, placeholderId) {
+        const input = document.getElementById(inputId);
+        const preview = document.getElementById(previewId);
+        const placeholder = document.getElementById(placeholderId);
+        if (!input || !preview || !placeholder) return;
+
+        input.addEventListener('change', function (e) {
+          const file = e.target.files && e.target.files[0];
+          if (!file) return;
+          const reader = new FileReader();
+          reader.onload = function (ev) {
+            preview.src = ev.target.result;
+            preview.removeAttribute('hidden');
+            placeholder.setAttribute('hidden', '');
+            const frame = preview.parentElement;
+            if (frame) {
+              frame.classList.remove('p-gutter-md', 'border-dashed');
+            }
+          };
+          reader.readAsDataURL(file);
+        });
+      }
+
+      bindPhotoPreview('highschool-photo-input', 'highschool-preview', 'highschool-placeholder');
+      bindPhotoPreview('university-photo-input', 'university-preview', 'university-placeholder');
+    })();
+  </script>
+
+
+</body></html>
